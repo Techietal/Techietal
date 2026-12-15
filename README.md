@@ -1,17 +1,22 @@
-<h1 align="center">Hi, I'm Silaparasetti Lohith 👋</h1>
+<h1 align="center">Silaparasetti Lohith</h1>
 
 <h3 align="center">
-AI-Focused Full-Stack Developer | Enterprise Automation | Machine Learning | Research
+Software Engineer — LLM Agents, Semantic Search/RAG & Python/FastAPI Systems
 </h3>
 
 <p align="center">
-I build enterprise-style applications that combine backend systems, frontend workflows,
-AI-assisted automation, machine learning, and research-backed optimization.
+Building production tool-using agents, hybrid semantic retrieval pipelines, LLM evaluation rubrics, and reliable cloud backends.
 </p>
 
 <p align="center">
-  <a href="https://github.com/Techietal">
-    <img src="https://komarev.com/ghpvc/?username=Techietal&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+  <a href="https://www.linkedin.com/in/lohith-silaparasetti/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:lohith.its@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.nature.com/articles/s41598-026-49785-5">
+    <img src="https://img.shields.io/badge/Publication-Scientific_Reports-181717?style=for-the-badge&logo=springernature&logoColor=white" alt="Publication" />
   </a>
 </p>
 
@@ -19,209 +24,59 @@ AI-assisted automation, machine learning, and research-backed optimization.
 
 ## About Me
 
-I am an AI-focused full-stack developer with experience in building practical, business-oriented applications using **FastAPI, React, ASP.NET, SQL, Python, and Machine Learning**.
+Software Engineer at **Biz2X** (previously **MAQ Software**), focused on shipping production AI systems and backend infrastructure:
 
-My work focuses on:
-
-* Enterprise workflow automation
-* AI-assisted business systems
-* Full-stack product development
-* ML-based decision support
-* Backend APIs and role-based systems
-* Research in workflow scheduling, cloud computing, and optimization
-
-I enjoy building systems that are not just functional, but structured like real enterprise-grade software.
+- **LLM Agents & Memory:** Multi-agent orchestration (LangGraph, Microsoft Agent Framework), tool calling, durable PostgreSQL checkpointing, and human-in-the-loop (HITL) pause/resume.
+- **Semantic Search & RAG:** Hybrid retrieval (Reciprocal Rank Fusion), `pgvector` and `ChromaDB` indexing, HyDE, code knowledge graphs, and incremental webhook-driven embedding pipelines.
+- **Reliability & Evaluation:** Deterministic + LLM hybrid evaluation rubrics, structured JSON outputs with schema guardrails, and containerized cloud deployments (AWS, GCP Cloud Run, Docker).
 
 ---
 
-## Flagship Project
+## Featured Systems
 
-### Order-To-Cash Agent Platform
+### [Order-To-Cash Agent Platform](https://github.com/Techietal/Order-To-Cash-Agent)
+*Python, FastAPI, Microsoft Agent Framework, PostgreSQL, ChromaDB, GLiNER, XGBoost, Celery, Redis, Docker, React*
 
-An enterprise-grade **Order-to-Cash automation platform** designed with AI-assisted workflows, role-based access, customer/admin portals, fraud review, credit validation, HITL approval, dispute management, collections, invoices, and analytics.
+- Built **5 tool-using domain agents** (KYC, Credit, Cash Application, Disputes, Collections) with depth-guarded agent-to-agent handoffs, proactive lifespan monitoring, and primary/fallback LLM routing.
+- Engineered custom async **PostgreSQL JSONB checkpointing** (`psycopg3`) for durable agent memory and tool-level HITL escalation/resume.
+- Integrated **ChromaDB** semantic matching (`all-MiniLM-L6-v2`), **GLiNER** entity extraction, **XGBoost** risk scoring, and RBAC-secured **FastAPI** control-plane APIs.
 
-<p>
-  <a href="https://github.com/Techietal/Order-To-Cash-Agent">
-    <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://main.d27bczp1dlsk6u.amplifyapp.com/">
-    <img src="https://img.shields.io/badge/Live_Demo-View_Project-00C853?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
+### [Project Pulse — Multi-Agent Engineering Health Platform](https://github.com/Techietal/Project-Pulse)
+*Python, LangGraph, ChromaDB, Pydantic, Streamlit, Docker*
 
-**Tech Stack:** FastAPI, React, SQL, XGBoost, Isolation Forest, GLiNER, Prophet, Machine Learning
-
-**Key Highlights:**
-
-* Built end-to-end O2C workflows across customer onboarding, order processing, disputes, collections, and invoice visibility
-* Implemented role-based access for Admins, Controllers, Collections Analysts, Dispute Managers, and Customers
-* Integrated AI-assisted fraud scoring, credit validation, risk review, dispute summaries, and HITL decision flows
-* Designed enterprise-style backend APIs, portal workflows, seeded data, dashboards, and automation-ready business logic
+- Built a **LangGraph** multi-agent pipeline (Status, Scope, Risk, Report, Cross-Project) analyzing Azure DevOps work items, PRs, and builds concurrently via `ThreadPoolExecutor` with per-project error isolation.
+- Implemented stateful sprint-baseline persistence in **ChromaDB** for scope-drift tracking and deterministic weighted risk scoring (0–100) backed by **Pydantic**-validated thresholds, `tenacity` retries, and graceful LLM fallbacks.
+- Engineered a guarded **LLM structured-JSON action planner** for work-item and sprint CRUD with allowlisted fields, dry-run/delete gates, `pytest` unit tests, a Streamlit dashboard, and Docker Compose packaging.
 
 ---
 
-## Featured Projects
+## Other Notable Repositories
 
-### Expense Tracker
-
-A full-stack **ASP.NET Core MVC expense management application** for tracking personal expenses, managing categories, viewing monthly summaries, and analyzing spending patterns through charts and filters.
-
-<p>
-  <a href="https://github.com/Techietal/Expense-Tracker">
-    <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://expense-tracker-latest-1n3g.onrender.com/">
-    <img src="https://img.shields.io/badge/Live_Demo-View_Project-00C853?style=for-the-badge&logo=render&logoColor=white" />
-  </a>
-</p>
-
-**Tech Stack:** ASP.NET Core MVC, SQLite, EF Core, Bootstrap 5, Chart.js, jQuery Validation
-
-**Key Highlights:**
-
-* Built CRUD workflows for adding, editing, deleting, and categorizing expenses
-* Designed dashboard-level financial visibility with monthly totals and visual charts
-* Added category and date-range filters for better expense analysis
-* Used EF Core and SQLite for structured data handling in a clean MVC architecture
+| Repository | Focus |
+|---|---|
+| [GeminiNote](https://github.com/Techietal/GeminiNote) | Document understanding, embeddings, and chat over uploaded files |
+| [Task-scheduling-algorithms](https://github.com/Techietal/Task-scheduling-algorithms) | Energy-aware and heterogeneous cloud workflow scheduling heuristics |
+| [Effective-Heart-Disease-prediction-using-hybrid-machine-learning-techniques](https://github.com/Techietal/Effective-Heart-Disease-prediction-using-hybrid-machine-learning-techniques) | Hybrid ensemble clinical ML evaluation (XGBoost, SVM, Random Forest) |
 
 ---
 
-### Project Pulse
+## Research & Honors
 
-A project and productivity-oriented application focused on organizing work, tracking progress, and improving visibility across tasks and project workflows.
-
-<p>
-  <a href="https://github.com/Techietal/Project-Pulse">
-    <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github" />
-  </a>
-</p>
-
-**Focus Areas:** Full-stack development, workflow management, productivity systems
+- **Publication:** [*Energy-constrained workflow scheduling for DVFS-enabled heterogeneous systems in cloud computing environments*](https://www.nature.com/articles/s41598-026-49785-5) — *Scientific Reports*, Springer Nature (2026)
+- **Institute Gold Medalist:** B.Tech in Information Technology (CGPA: 9.62/10), Indian Institute of Information Technology, Sonepat
+- **Competitive Programming:** Ranked **73rd** in ICPC 2025 Kanpur Regionals (396th in ICPC 2025 Preliminary; 431st in ICPC 2024 Preliminary)
 
 ---
 
-### GeminiNote
+## Core Tech Stack
 
-An AI-powered note and document interaction system inspired by intelligent document assistants.
-
-<p>
-  <a href="https://github.com/Techietal/GeminiNote">
-    <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github" />
-  </a>
-</p>
-
-**Focus Areas:** Generative AI, document understanding, embeddings, chat over uploaded content
+- **Languages:** Python, C++, Java, JavaScript, SQL
+- **Agents, RAG & LLMs:** LangGraph, LangChain, Microsoft Agent Framework, Hybrid Retrieval (RRF), `pgvector`, `ChromaDB`, Knowledge Graphs, HyDE, Structured Outputs, LLM Evaluation, MCP
+- **Backend & Infrastructure:** FastAPI, Pydantic, PostgreSQL, Redis, Celery, Docker, AWS, GCP (Cloud Run), GitLab CI/CD, GitHub Actions, React
 
 ---
 
-### Effective Heart Disease Prediction
-
-A machine learning project focused on heart disease prediction using hybrid ML techniques and comparative model evaluation.
-
-<p>
-  <a href="https://github.com/Techietal/Effective-Heart-Disease-prediction-using-hybrid-machine-learning-techniques">
-    <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github" />
-  </a>
-</p>
-
-**Tech Stack:** Python, XGBoost, SVM, Random Forest, Machine Learning
-
-**Key Highlights:**
-
-* Compared multiple machine learning models for clinical prediction
-* Used hybrid and ensemble-based approaches to improve reliability
-* Focused on accuracy, model comparison, and healthcare-oriented decision support
-
----
-
-### TravelUp
-
-A travel-focused web application demonstrating product-oriented frontend/backend development and user-centered application design.
-
-<p>
-  <a href="https://github.com/Techietal/TravelUp">
-    <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github" />
-  </a>
-</p>
-
-**Focus Areas:** Web development, UI workflows, travel-tech application logic
-
----
-
-### My Portfolio
-
-A personal portfolio website designed to showcase skills, projects, experience, and technical work in a clean web format.
-
-<p>
-  <a href="https://github.com/Techietal/My-Portfolio">
-    <img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://my-portfolio-liart-nine-63.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_Portfolio-Visit_Site-00C853?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
-
-**Focus Areas:** Personal branding, frontend development, portfolio design
-
----
-
-## Research & Publications
-
-I have also worked on research related to cloud computing, heterogeneous systems, scheduling algorithms, and optimization.
-
-### Energy-constrained workflow scheduling for DVFS-enabled heterogeneous systems in cloud computing environments
-
-Published in **Scientific Reports**, 2026.
-
-**Research Focus:**
-Energy-aware workflow scheduling, heterogeneous cloud systems, DVFS-enabled processors, scientific workflows, makespan optimization, and energy constraints.
-
----
-
-### Scheduling Algorithms in Heterogeneous Cloud Computing Systems
-
-Research work focused on workflow scheduling, heterogeneous computing, energy-aware execution, and performance comparison across scheduling heuristics.
-
-**Research Focus:**
-Scientific workflow scheduling, cloud computing, heuristic algorithms, energy efficiency, makespan reduction, and benchmark-driven evaluation.
-
----
-
-## Tech Stack
-
-### Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,ts,java,cs,cpp,html,css" />
-</p>
-
-### Frameworks & Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,react,dotnet,nodejs,git,github,docker,vscode,visualstudio" />
-</p>
-
-### AI / ML / Data
-
-<p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn" />
-</p>
-
-**Additional Tools & Areas:**
-Machine Learning, XGBoost, Isolation Forest, Prophet, GLiNER, Power BI, REST APIs, SQL databases, dashboarding, analytics, and enterprise workflow systems.
-
----
-
-## GitHub Activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Techietal&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Techietal&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## Contribution Activity
+## Activity
 
 <p align="center">
   <picture>
@@ -229,26 +84,4 @@ Machine Learning, XGBoost, Isolation Forest, Prophet, GLiNER, Power BI, REST API
     <source media="(prefers-color-scheme: light)" srcset="assets/github-snake.svg" />
     <img alt="GitHub contribution snake animation" src="assets/github-snake.svg" />
   </picture>
-</p>
-
----
-
-## Current Focus
-
-* Building AI-assisted enterprise applications
-* Improving full-stack backend/frontend architecture
-* Working with ML-powered decision support systems
-* Strengthening production-style project documentation
-* Exploring cloud, scheduling, optimization, and agentic workflows
-
----
-
-## Connect With Me
-
-<p align="center">
-  <a href="https://github.com/Techietal">GitHub</a>
-  ·
-  <a href="https://www.linkedin.com/in/lohith-silaparasetti-232166260/">LinkedIn</a>
-  ·
-  <a href="mailto:lohith.its@gmail.com">Email</a>
 </p>
