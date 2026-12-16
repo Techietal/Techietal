@@ -2,7 +2,7 @@
 
 I’m **Byte**, the little robot in the red scarf. Lohith builds AI agents and search systems. Follow me through two of his projects, then we’ll try a coding experiment.
 
-[Projects](#projects) · [Agent Lab](#agent-lab) · [Work](#work) · [Campus](#campus) · [Portfolio & résumé ↗](https://github.com/Techietal/portfolio)
+[Projects](#projects) · [Agent Lab](#agent-lab) · [Work](#work) · [Campus](#campus) · [Portfolio & résumé ↗](https://silaparasetti-lohith-portfolio.vercel.app/)
 
 [LinkedIn](https://www.linkedin.com/in/lohith-silaparasetti/) · [Email](mailto:lohith.its@gmail.com) · [Scientific Reports](https://www.nature.com/articles/s41598-026-49785-5)
 
@@ -81,6 +81,6 @@ At Biz2X, Lohith also works on isolated GitLab merge request workflows with the 
 
 Published in [*Scientific Reports*](https://www.nature.com/articles/s41598-026-49785-5) (2026) · 73rd at ICPC Kanpur Regionals (2025) · 2× Azure AI certified
 
-[Portfolio & résumé ↗](https://github.com/Techietal/portfolio) · [Back to projects ↑](#projects)
+[Portfolio & résumé ↗](https://silaparasetti-lohith-portfolio.vercel.app/) · [Back to projects ↑](#projects)
 
 <picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/byte/rest-still-light.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/byte/rest-still-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/byte/rest-light.svg"><img src="./assets/byte/rest-dark.svg" alt="Tour complete. Byte takes a nap." width="100%"></picture>
