@@ -1,56 +1,23 @@
-<h1 align="center">Silaparasetti Lohith</h1>
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/byte/hello-still-light.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/byte/hello-still-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/byte/hello-light.svg"><img src="./assets/byte/hello-dark.svg" alt="Hi! I’m Byte. Meet Lohith Silaparasetti (@Techietal), AI systems and backend engineer." width="100%"></picture>
 
-<h3 align="center">
-Software Engineer — LLM Agents, Semantic Search/RAG & Python/FastAPI Systems
-</h3>
+I’m **Byte**, the little robot in the red scarf. Lohith builds AI agents and search systems. Follow me through two of his projects, then we’ll try a coding experiment.
 
-<p align="center">
-Building production tool-using agents, hybrid semantic retrieval pipelines, LLM evaluation rubrics, and reliable cloud backends.
-</p>
+[Projects](#projects) · [Agent Lab](#agent-lab) · [Work](#work) · [Campus](#campus) · [Portfolio & résumé ↗](https://github.com/Techietal/portfolio)
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/lohith-silaparasetti/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:lohith.its@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.nature.com/articles/s41598-026-49785-5">
-    <img src="https://img.shields.io/badge/Publication-Scientific_Reports-181717?style=for-the-badge&logo=springernature&logoColor=white" alt="Publication" />
-  </a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/lohith-silaparasetti/) · [Email](mailto:lohith.its@gmail.com) · [Scientific Reports](https://www.nature.com/articles/s41598-026-49785-5)
 
----
+## Projects
 
-## About Me
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/byte/pulse-still-light.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/byte/pulse-still-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/byte/pulse-light.svg"><img src="./assets/byte/pulse-dark.svg" alt="Byte inspects a heartbeat monitor to check the project’s pulse." width="100%"></picture>
 
-Software Engineer at **Biz2X** (previously **MAQ Software**), focused on shipping production AI systems and backend infrastructure:
+[**Project Pulse ↗**](https://github.com/Techietal/Project-Pulse) uses LangGraph agents to track engineering health across Azure DevOps projects.
 
-- **LLM Agents & Memory:** Multi-agent orchestration (LangGraph, Microsoft Agent Framework), tool calling, durable PostgreSQL checkpointing, and human-in-the-loop (HITL) pause/resume.
-- **Semantic Search & RAG:** Hybrid retrieval (Reciprocal Rank Fusion), `pgvector` and `ChromaDB` indexing, HyDE, code knowledge graphs, and incremental webhook-driven embedding pipelines.
-- **Reliability & Evaluation:** Deterministic + LLM hybrid evaluation rubrics, structured JSON outputs with schema guardrails, and containerized cloud deployments (AWS, GCP Cloud Run, Docker).
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/byte/order-still-light.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/byte/order-still-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/byte/order-light.svg"><img src="./assets/byte/order-dark.svg" alt="Byte carries an order between the warehouse and a database." width="100%"></picture>
 
----
+[**O2C Agent ↗**](https://github.com/Techietal/Order-To-Cash-Agent) coordinates five agents across the order-to-cash workflow. Each checkpoint in PostgreSQL records how far the order has travelled.
 
-## Featured Systems
-
-### [Order-To-Cash Agent Platform](https://github.com/Techietal/Order-To-Cash-Agent)
-*Python, FastAPI, Microsoft Agent Framework, PostgreSQL, ChromaDB, GLiNER, XGBoost, Celery, Redis, Docker, React*
-
-- Built **5 tool-using domain agents** (KYC, Credit, Cash Application, Disputes, Collections) with depth-guarded agent-to-agent handoffs, proactive lifespan monitoring, and primary/fallback LLM routing.
-- Engineered custom async **PostgreSQL JSONB checkpointing** (`psycopg3`) for durable agent memory and tool-level HITL escalation/resume.
-- Integrated **ChromaDB** semantic matching (`all-MiniLM-L6-v2`), **GLiNER** entity extraction, **XGBoost** risk scoring, and RBAC-secured **FastAPI** control-plane APIs.
-
-### [Project Pulse — Multi-Agent Engineering Health Platform](https://github.com/Techietal/Project-Pulse)
-*Python, LangGraph, ChromaDB, Pydantic, Streamlit, Docker*
-
-- Built a **LangGraph** multi-agent pipeline (Status, Scope, Risk, Report, Cross-Project) analyzing Azure DevOps work items, PRs, and builds concurrently via `ThreadPoolExecutor` with per-project error isolation.
-- Implemented stateful sprint-baseline persistence in **ChromaDB** for scope-drift tracking and deterministic weighted risk scoring (0–100) backed by **Pydantic**-validated thresholds, `tenacity` retries, and graceful LLM fallbacks.
-- Engineered a guarded **LLM structured-JSON action planner** for work-item and sprint CRUD with allowlisted fields, dry-run/delete gates, `pytest` unit tests, a Streamlit dashboard, and Docker Compose packaging.
-
----
-
-## Other Notable Repositories
+<details>
+<summary>More projects</summary>
 
 | Repository | Focus |
 |---|---|
@@ -58,30 +25,62 @@ Software Engineer at **Biz2X** (previously **MAQ Software**), focused on shippin
 | [Task-scheduling-algorithms](https://github.com/Techietal/Task-scheduling-algorithms) | Energy-aware and heterogeneous cloud workflow scheduling heuristics |
 | [Effective-Heart-Disease-prediction-using-hybrid-machine-learning-techniques](https://github.com/Techietal/Effective-Heart-Disease-prediction-using-hybrid-machine-learning-techniques) | Hybrid ensemble clinical ML evaluation (XGBoost, SVM, Random Forest) |
 
----
+</details>
 
-## Research & Honors
+## Agent Lab
 
-- **Publication:** [*Energy-constrained workflow scheduling for DVFS-enabled heterogeneous systems in cloud computing environments*](https://www.nature.com/articles/s41598-026-49785-5) — *Scientific Reports*, Springer Nature (2026)
-- **Institute Gold Medalist:** B.Tech in Information Technology (CGPA: 9.62/10), Indian Institute of Information Technology, Sonepat
-- **Competitive Programming:** Ranked **73rd** in ICPC 2025 Kanpur Regionals (396th in ICPC 2025 Preliminary; 431st in ICPC 2024 Preliminary)
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/byte/lab-still-light.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/byte/lab-still-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/byte/lab-light.svg"><img src="./assets/byte/lab-dark.svg" alt="Byte investigates which file the same model opens first in two coding harnesses." width="100%"></picture>
 
----
+**Try this in Perch AI and DeepSeek Harness** with DeepSeek V4.1 Flash, a fresh session and the same commit of a search project.
 
-## Core Tech Stack
+> Find where this repository decides which results to rerank. Trace one query from the API to that decision. Cite files and line numbers. Leave the code unchanged.
 
-- **Languages:** Python, C++, Java, JavaScript, SQL
-- **Agents, RAG & LLMs:** LangGraph, LangChain, Microsoft Agent Framework, Hybrid Retrieval (RRF), `pgvector`, `ChromaDB`, Knowledge Graphs, HyDE, Structured Outputs, LLM Evaluation, MCP
-- **Backend & Infrastructure:** FastAPI, Pydantic, PostgreSQL, Redis, Celery, Docker, AWS, GCP (Cloud Run), GitLab CI/CD, GitHub Actions, React
+<details>
+<summary>Open Byte’s notebook</summary>
 
----
+Repeat three times per harness with the same tool permissions. Log the first five files opened, the time to the first correct citation and any missed steps. Check the trace against the code before comparing speed.
 
-## Activity
+**Lohith’s setup**
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/github-snake.svg" />
-    <img alt="GitHub contribution snake animation" src="assets/github-snake.svg" />
-  </picture>
-</p>
+| Harness | Models |
+| --- | --- |
+| Claude Code | Opus 5.5 |
+| Codex | GPT-6.3 Astra |
+| OpenCode | GLM-5.4 · GLM-5.3 Flash |
+| Perch AI | DeepSeek V4.1 Flash |
+| DeepSeek Harness | DeepSeek V4.1 Flash |
+
+</details>
+
+## Work
+
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/byte/search-still-light.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/byte/search-still-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/byte/search-light.svg"><img src="./assets/byte/search-dark.svg" alt="Byte searches for code across 400+ repositories and Jira spaces." width="100%"></picture>
+
+**Biz2X** · Aug 2026 – present
+
+Lohith builds hybrid search across 400+ repositories and Jira spaces with `pgvector`, code graphs and HyDE. Webhooks trigger incremental indexing on Cloud Run.
+
+**MAQ Software** · Jan – Jul 2026
+
+Lohith built a patient intake agent using PostgreSQL hybrid search and structured outputs. Intake time fell **66.7%** and clinician capacity rose **40%**.
+
+<details>
+<summary>Peek inside the toolbox</summary>
+
+Python · FastAPI · PostgreSQL · LangGraph · MCP · Docker · GCP · AWS
+
+At Biz2X, Lohith also works on isolated GitLab merge request workflows with the Cursor SDK and maintains 10+ MCP knowledge bases. At MAQ Software, he used reciprocal rank fusion and built rule-based emergency detection and triage APIs.
+
+</details>
+
+## Campus
+
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/byte/campus-still-light.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/byte/campus-still-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/byte/campus-light.svg"><img src="./assets/byte/campus-dark.svg" alt="Byte wears Lohith’s Institute Gold Medal." width="100%"></picture>
+
+**IIIT Sonepat** · B.Tech IT · Institute Gold Medal · 9.62/10
+
+Published in [*Scientific Reports*](https://www.nature.com/articles/s41598-026-49785-5) (2026) · 73rd at ICPC Kanpur Regionals (2025) · 2× Azure AI certified
+
+[Portfolio & résumé ↗](https://github.com/Techietal/portfolio) · [Back to projects ↑](#projects)
+
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/byte/rest-still-light.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/byte/rest-still-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/byte/rest-light.svg"><img src="./assets/byte/rest-dark.svg" alt="Tour complete. Byte takes a nap." width="100%"></picture>
